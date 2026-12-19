@@ -1,6 +1,6 @@
 import { ArrowRight, ArrowUp, ChartNoAxesCombined, UserCheck, Users, UserX } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { numberFormat, percentFormat } from '../../format.js'
+import { numberFormat, percentFormat } from '../../utils/format.js'
 import Sparkline from '../charts/Sparkline.jsx'
 
 const DAYS = 30

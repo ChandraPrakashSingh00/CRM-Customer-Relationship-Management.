@@ -6,9 +6,9 @@ import {
   numberFormat,
   percentFormat,
   rupeeFormat,
-} from '../../format.js'
+} from '../../utils/format.js'
 import TrendChart from '../charts/TrendChart.jsx'
-import Panel from './Panel.jsx'
+import Panel from '../ui/Panel.jsx'
 
 const CRORE = 10_000_000
 

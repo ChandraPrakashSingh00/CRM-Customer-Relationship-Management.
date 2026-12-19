@@ -6,7 +6,7 @@
 process.env.TZ = 'Asia/Kolkata'
 
 const { app } = await import('../../server/src/app.js')
-const { connectDB } = await import('../../server/src/db.js')
+const { connectDB } = await import('../../server/src/config/db.js')
 
 export default async function handler(req, res) {
   try {

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { numberFormat, percentFormat } from '../../format.js'
+import { numberFormat, percentFormat } from '../../utils/format.js'
 
 // One bar per row, filled by its share of the total; each row links to the leads it counts.
 function BarList({ rows, total }) {

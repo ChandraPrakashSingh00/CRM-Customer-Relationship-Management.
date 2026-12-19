@@ -1,8 +1,8 @@
 import { IdCard } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import { numberFormat, percentFormat } from '../../format.js'
-import Meter from './Meter.jsx'
-import Panel from './Panel.jsx'
+import { numberFormat, percentFormat } from '../../utils/format.js'
+import Meter from '../ui/Meter.jsx'
+import Panel from '../ui/Panel.jsx'
 
 const ROWS = 5
 

@@ -1,5 +1,6 @@
 import express from 'express'
-import { errorHandler } from './error-handler.js'
+import { blockOtherSites } from './middleware/block-other-sites.js'
+import { errorHandler } from './middleware/error-handler.js'
 import dashboardRoutes from './routes/dashboard.js'
 import employeeRoutes from './routes/employees.js'
 import followUpRoutes from './routes/follow-ups.js'
@@ -9,13 +10,7 @@ import reportRoutes from './routes/reports.js'
 
 export const app = express()
 
-// Stops other websites from using this API through the visitor's browser.
-app.use((req, res, next) => {
-  if (req.get('Sec-Fetch-Site') === 'cross-site') {
-    return res.status(403).json({ message: 'Requests from other websites are not allowed' })
-  }
-  next()
-})
+app.use(blockOtherSites)
 
 // Large enough for a spreadsheet import
 app.use(express.json({ limit: '2mb' }))

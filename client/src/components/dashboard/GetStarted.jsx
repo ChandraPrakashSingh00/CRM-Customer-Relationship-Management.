@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { numberFormat } from '../../format.js'
+import { numberFormat } from '../../utils/format.js'
 
 function Step({ number, title, children, action }) {
   return (

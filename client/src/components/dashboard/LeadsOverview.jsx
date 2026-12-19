@@ -1,8 +1,8 @@
 import { ChartNoAxesColumnIncreasing } from 'lucide-react'
 import { useState } from 'react'
-import { formatMonth, formatShortDay, numberFormat } from '../../format.js'
+import { formatMonth, formatShortDay, numberFormat } from '../../utils/format.js'
 import TrendChart from '../charts/TrendChart.jsx'
-import Panel from './Panel.jsx'
+import Panel from '../ui/Panel.jsx'
 
 const MONTHS = 12
 const RANGES = [

@@ -1,6 +1,6 @@
 import { app } from './app.js'
-import { connectDB } from './db.js'
-import { startReminders } from './reminders.js'
+import { connectDB } from './config/db.js'
+import { startReminders } from './services/reminders.js'
 
 const PORT = process.env.PORT || 5001
 // The API has no login yet, so by default only this computer can reach it.

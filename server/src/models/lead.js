@@ -1,6 +1,6 @@
 import mongoose from 'mongoose'
-import { dayKey, isDayKey } from '../dates.js'
-import { EMAIL_PATTERN } from '../validators.js'
+import { dayKey, isDayKey } from '../utils/dates.js'
+import { EMAIL_PATTERN } from '../utils/validators.js'
 import { Employee } from './employee.js'
 
 // Keep these lists in sync with client/src/constants.js

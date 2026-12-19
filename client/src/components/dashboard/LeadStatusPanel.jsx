@@ -1,8 +1,8 @@
 import { ChartPie } from 'lucide-react'
 import { STATUS_COLOR, STATUS_TEXT_COLOR } from '../../constants.js'
-import { numberFormat, percentFormat } from '../../format.js'
+import { numberFormat, percentFormat } from '../../utils/format.js'
 import Donut from '../charts/Donut.jsx'
-import Panel from './Panel.jsx'
+import Panel from '../ui/Panel.jsx'
 
 function LeadStatusPanel({ byStatus, total, className }) {
   return (

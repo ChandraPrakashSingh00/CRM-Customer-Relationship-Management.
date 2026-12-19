@@ -1,13 +1,14 @@
 import { ChartColumn } from 'lucide-react'
 import { useSearchParams } from 'react-router-dom'
-import { api } from '../api.js'
 import ComparisonBars from '../components/charts/ComparisonBars.jsx'
 import TrendChart from '../components/charts/TrendChart.jsx'
-import Panel from '../components/dashboard/Panel.jsx'
-import EmptyState from '../components/EmptyState.jsx'
-import ErrorMessage from '../components/ErrorMessage.jsx'
-import Field from '../components/Field.jsx'
-import PageHeader from '../components/PageHeader.jsx'
+import PageHeader from '../components/layout/PageHeader.jsx'
+import EmptyState from '../components/ui/EmptyState.jsx'
+import ErrorMessage from '../components/ui/ErrorMessage.jsx'
+import Field from '../components/ui/Field.jsx'
+import Panel from '../components/ui/Panel.jsx'
+import { useRequest } from '../hooks/useRequest.js'
+import { api } from '../services/api.js'
 import {
   dateFormat,
   dayFromToday,
@@ -18,8 +19,7 @@ import {
   percentFormat,
   rupeeFormat,
   toDayKey,
-} from '../format.js'
-import { useRequest } from '../useRequest.js'
+} from '../utils/format.js'
 
 // The same colours as on the dashboard.
 const ADDED = { label: 'Leads added', color: 'text-brand' }

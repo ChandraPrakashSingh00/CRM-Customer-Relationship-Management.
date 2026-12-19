@@ -1,13 +1,13 @@
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
-import { api } from './api.js'
-import Sidebar from './components/Sidebar.jsx'
-import { DueContext } from './due.js'
+import Sidebar from './components/layout/Sidebar.jsx'
+import { DueContext } from './context/due.js'
+import { useRequest } from './hooks/useRequest.js'
 import DashboardPage from './pages/DashboardPage.jsx'
 import EmployeesPage from './pages/EmployeesPage.jsx'
 import FollowUpsPage from './pages/FollowUpsPage.jsx'
 import LeadsPage from './pages/LeadsPage.jsx'
 import ReportsPage from './pages/ReportsPage.jsx'
-import { useRequest } from './useRequest.js'
+import { api } from './services/api.js'
 
 const NOTHING_DUE = { overdue: 0, today: 0 }
 

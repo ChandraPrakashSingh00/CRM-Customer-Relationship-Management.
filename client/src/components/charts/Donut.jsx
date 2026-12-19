@@ -1,4 +1,4 @@
-import { numberFormat } from '../../format.js'
+import { numberFormat } from '../../utils/format.js'
 
 const GAP = 1.2
 

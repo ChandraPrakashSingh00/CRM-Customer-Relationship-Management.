@@ -1,5 +1,5 @@
 import mongoose from 'mongoose'
-import { EMAIL_PATTERN } from '../validators.js'
+import { EMAIL_PATTERN } from '../utils/validators.js'
 
 const employeeSchema = new mongoose.Schema(
   {

@@ -1,7 +1,7 @@
 import { UserPlus } from 'lucide-react'
-import { formatPastDay } from '../../format.js'
-import StatusBadge from '../StatusBadge.jsx'
-import Panel from './Panel.jsx'
+import { formatPastDay } from '../../utils/format.js'
+import StatusBadge from '../leads/StatusBadge.jsx'
+import Panel from '../ui/Panel.jsx'
 
 function RecentLeads({ leads, onOpen, className }) {
   return (
